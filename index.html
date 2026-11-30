@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obedience and Control | Dominance, Discipline & Transformation</title>
+  <meta name="description" content="Exclusive protocol of obedience, control, and radical discipline. Overhaul your habits and take absolute control of your life.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cinzel+Decorative:wght@700&family=Press+Start+2P&family=Syne:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/mini-collar.png">
+</head>
+<body>
+
+  <!-- Background Particle Atmosphere -->
+  <canvas id="particle-canvas"></canvas>
+
+  <div class="site-wrapper">
+
+    <!-- Top Navigation -->
+    <header class="site-nav">
+      <div class="nav-container">
+        <a href="index.html" class="nav-brand">
+          <img src="assets/mini-collar.png" alt="Obedience and Control Emblem" class="brand-icon">
+          <div>
+            <span class="brand-text">Obedience & Control</span>
+            <span class="brand-sub">DISCIPLINE PROTOCOL</span>
+          </div>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="#manifiesto" class="nav-link">Manifesto</a></li>
+          <li><a href="paquetes.html" class="nav-link">Packages</a></li>
+          <li><a href="#contacto" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="btn-nav-glamour btn-open-tribute" title="Send a tribute of devotion & luxury gifts">
+            <span class="glamour-icon">✨</span> Tributes & Gifts
+          </button>
+          <button id="soundToggleBtn" class="sound-toggle-btn" title="Toggle audio sound effects">
+            <span>🔇</span> Sound: OFF
+          </button>
+          <a href="paquetes.html" class="btn-nav-cta">View Packages</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Hero Section (Original Hand-Drawn Dogs & Spiked Collar with Ties) -->
+    <main>
+      <section class="hero-section">
+        <div class="hero-visual-container">
+
+          <!-- Authentic Hero Artwork (Original Drawing from Initial Design, Large Scale) -->
+          <div class="hero-art-container">
+            <img src="assets/hero.png" alt="Obedience and Control - Guard Dogs and Spiked Collar" class="hero-art-image">
+            
+            <!-- SVG Ties Overlay on ALL 4 Doberman Guard Dogs (Matte Finish - Same Color as Dogs) -->
+            <svg class="hero-art-overlay" viewBox="0 0 421 508" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <filter id="matteTieShadow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.85"/>
+                </filter>
+              </defs>
+
+              <!-- Dog 1 (Top Left Doberman) Matte Hand-Drawn Tie -->
+              <g class="dog-tie-group" filter="url(#matteTieShadow)">
+                <!-- Tie Knot -->
+                <polygon points="169,115 181,115 178,124 172,124" fill="#2a1f1f" stroke="#9a8686" stroke-width="1.2"/>
+                <!-- Tie Blade -->
+                <path d="M172 124 L178 124 L184 155 L175 165 L166 155 Z" fill="#221919" stroke="#9a8686" stroke-width="1.2"/>
+                <!-- Center Fold / Sketch Line -->
+                <line x1="175" y1="124" x2="175" y2="162" stroke="#766464" stroke-width="0.9"/>
+                <!-- Knot Subtle Fold -->
+                <line x1="173" y1="119" x2="177" y2="119" stroke="#766464" stroke-width="0.8"/>
+              </g>
+
+              <!-- Dog 2 (Top Right Doberman) Matte Hand-Drawn Tie -->
+              <g class="dog-tie-group" filter="url(#matteTieShadow)">
+                <!-- Tie Knot -->
+                <polygon points="221,105 233,105 230,114 224,114" fill="#2a1f1f" stroke="#9a8686" stroke-width="1.2"/>
+                <!-- Tie Blade -->
+                <path d="M224 114 L230 114 L236 145 L227 155 L218 145 Z" fill="#221919" stroke="#9a8686" stroke-width="1.2"/>
+                <!-- Center Fold / Sketch Line -->
+                <line x1="227" y1="114" x2="227" y2="152" stroke="#766464" stroke-width="0.9"/>
+                <!-- Knot Subtle Fold -->
+                <line x1="225" y1="109" x2="229" y2="109" stroke="#766464" stroke-width="0.8"/>
+              </g>
+
+              <!-- Dog 3 (Bottom Left Doberman) Matte Hand-Drawn Tie (Centered Under Nose) -->
+              <g class="dog-tie-group" filter="url(#matteTieShadow)">
+                <!-- Tie Knot -->
+                <polygon points="184,397 196,397 193,406 187,406" fill="#2a1f1f" stroke="#9a8686" stroke-width="1.2"/>
+                <!-- Tie Blade -->
+                <path d="M187 406 L193 406 L199 437 L190 447 L181 437 Z" fill="#221919" stroke="#9a8686" stroke-width="1.2"/>
+                <!-- Center Fold / Sketch Line -->
+                <line x1="190" y1="406" x2="190" y2="444" stroke="#766464" stroke-width="0.9"/>
+                <!-- Knot Subtle Fold -->
+                <line x1="188" y1="401" x2="192" y2="401" stroke="#766464" stroke-width="0.8"/>
+              </g>
+
+              <!-- Dog 4 (Bottom Right Doberman) Matte Hand-Drawn Tie (Centered Under Nose) -->
+              <g class="dog-tie-group" filter="url(#matteTieShadow)">
+                <!-- Tie Knot -->
+                <polygon points="245,375 257,375 254,384 248,384" fill="#2a1f1f" stroke="#9a8686" stroke-width="1.2"/>
+                <!-- Tie Blade -->
+                <path d="M248 384 L254 384 L260 415 L251 425 L242 415 Z" fill="#221919" stroke="#9a8686" stroke-width="1.2"/>
+                <!-- Center Fold / Sketch Line -->
+                <line x1="251" y1="384" x2="251" y2="422" stroke="#766464" stroke-width="0.9"/>
+                <!-- Knot Subtle Fold -->
+                <line x1="249" y1="379" x2="253" y2="379" stroke="#766464" stroke-width="0.8"/>
+              </g>
+            </svg>
+
+            <!-- Interactive Hexagonal SEE Button directly over the collar's button -->
+            <a href="paquetes.html" class="see-button-hotspot" id="seeButton" aria-label="Explore Obedience and Control packages">
+              SEE
+            </a>
+          </div>
+
+          <p class="see-hint" style="margin-top: 1.2rem;">Click SEE to enter the discipline protocols</p>
+
+          <!-- Hero Glamour Tribute & Gifts Banner -->
+          <div class="glamour-cta-wrapper">
+            <button class="btn-glamour-hero btn-open-tribute">
+              <span class="sparkle">✦</span> SPOIL & DEVOTION: SEND A TRIBUTE & LUXURY GIFTS <span class="sparkle">✦</span>
+            </button>
+            <p class="glamour-subtext">Prove your reverence with exclusive gifts, champagne, and voluntary tributes</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Philosophy & Manifesto Section -->
+      <section id="manifiesto" class="philosophy-section">
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-tag">THE MANIFESTO</span>
+            <h2 class="section-title">Submission to Discipline</h2>
+            <p class="section-desc">
+              Chaos in your life stems from a total lack of accountability. When no one watches your steps, you default to weakness. Here, we eliminate every escape route.
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <div class="pillar-num">01</div>
+              <h3 class="pillar-title">Relentless Oversight</h3>
+              <p class="pillar-text">
+                <strong>God's Eye Mode</strong> protocol: continuous 24/7 monitoring of habits, sleep, time, and output. Mandatory morning and evening check-ins with photo evidence.
+              </p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-num">02</div>
+              <h3 class="pillar-title">Zero Tolerance for Excuses</h3>
+              <p class="pillar-text">
+                Every justification is a trap set by your mediocre self. We enforce immediate consequences to forge an unbreakable iron will.
+              </p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-num">03</div>
+              <h3 class="pillar-title">Complete Rebuilding</h3>
+              <p class="pillar-text">
+                From the mandatory initial <strong>Assessment</strong> to <strong>Level Up Your Gains</strong> and <strong>Confident</strong>, we systematically reconstruct your life.
+              </p>
+            </div>
+          </div>
+
+          <!-- CTA Banner to Packages -->
+          <div class="cta-banner">
+            <h3>Ready to put on the collar and take control?</h3>
+            <p>Discover the 5 official protocols available on the packages page and start today.</p>
+            <a href="paquetes.html" class="see-button" style="display:inline-flex; width: 220px; font-size:1rem; letter-spacing: 2px;">
+              GO TO PACKAGES
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contacto" class="site-footer">
+      <div class="footer-container">
+        <div class="footer-brand">Obedience and Control</div>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="paquetes.html" class="footer-link">Packages & Pricing</a></li>
+          <li><a href="#" class="footer-link btn-open-tribute">Tributes & Gifts</a></li>
+        </ul>
+        <p class="footer-disclaimer">
+          All protocols require strict commitment and mutual personal consent. Rates expressed in USD grant exclusive access to strictly limited monthly slots.
+        </p>
+        <p class="footer-copy">© 2026 Obedience and Control. All rights reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Modal 1: Glamour Tributes & Luxury Gifts -->
+  <div id="tributeModal" class="modal-overlay">
+    <div class="modal-box tribute-modal-box">
+      <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+      
+      <!-- Normal Tribute State -->
+      <div id="tributeFormState">
+        <div class="modal-header">
+          <div class="tribute-crown-badge">👑</div>
+          <h3 class="modal-title" style="color: var(--accent-gold);">GLAMOUR TRIBUTES & LUXURY GIFTS</h3>
+          <p class="modal-subtitle">Offer Devotion • Spoil with Luxury • Earn Special Favor</p>
+        </div>
+
+        <!-- Tribute Tabs -->
+        <div class="tribute-tabs">
+          <button type="button" class="tribute-tab active" data-tribute-tab="tip">💵 Voluntary Tribute (Tip)</button>
+          <button type="button" class="tribute-tab" data-tribute-tab="gifts">🎁 Luxury Wishlist Spoils</button>
+        </div>
+
+        <!-- Tab 1: Direct Tip / Tribute -->
+        <div id="tributeTabTip" class="tribute-tab-content active">
+          <p class="tribute-intro">
+            True subordinates take pride in voluntarily spoiling their authority. Select your devotion tribute below:
+          </p>
+          
+          <div class="tip-preset-grid">
+            <button type="button" class="tip-preset-btn" data-amount="25">
+              <span class="tip-val">$25</span>
+              <span class="tip-desc">Token of Admiration 🍸</span>
+            </button>
+            <button type="button" class="tip-preset-btn active" data-amount="50">
+              <span class="tip-val">$50</span>
+              <span class="tip-desc">Champagne Devotion 🍾</span>
+            </button>
+            <button type="button" class="tip-preset-btn" data-amount="100">
+              <span class="tip-val">$100</span>
+              <span class="tip-desc">Royal Submission 💎</span>
+            </button>
+            <button type="button" class="tip-preset-btn" data-amount="250">
+              <span class="tip-val">$250</span>
+              <span class="tip-desc">Supreme Adoration 👑</span>
+            </button>
+          </div>
+
+          <div class="form-group" style="margin-top: 1rem;">
+            <label class="form-label">Custom Tribute Amount (USD)</label>
+            <input type="number" id="customTipInput" class="form-input" placeholder="Enter custom amount, e.g. 150" min="5">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Devotion Note (Optional Message)</label>
+            <textarea id="tributeNoteInput" class="form-textarea" rows="2" placeholder="Write a note of submission, appreciation, or reverence..."></textarea>
+          </div>
+        </div>
+
+        <!-- Tab 2: Luxury Gifts Wishlist -->
+        <div id="tributeTabGifts" class="tribute-tab-content">
+          <p class="tribute-intro">
+            Select bespoke luxury spoils to send directly to your trainer:
+          </p>
+
+          <div class="luxury-gifts-grid">
+            <div class="gift-card" data-gift-title="Christian Louboutin Red Soles" data-gift-price="1195">
+              <div class="gift-icon">👠</div>
+              <div class="gift-info">
+                <h4 class="gift-title">Christian Louboutin Stilettos</h4>
+                <p class="gift-desc">Iconic black patent red bottom heels</p>
+                <div class="gift-price">$1,195 USD</div>
+              </div>
+              <button type="button" class="btn-select-gift">Select</button>
+            </div>
+
+            <div class="gift-card" data-gift-title="Dom Pérignon Vintage Champagne" data-gift-price="350">
+              <div class="gift-icon">🍾</div>
+              <div class="gift-info">
+                <h4 class="gift-title">Dom Pérignon Vintage</h4>
+                <p class="gift-desc">Prestige champagne for victory celebrations</p>
+                <div class="gift-price">$350 USD</div>
+              </div>
+              <button type="button" class="btn-select-gift">Select</button>
+            </div>
+
+            <div class="gift-card" data-gift-title="Luxury Spiked Leather Choker Set" data-gift-price="280">
+              <div class="gift-icon">🖤</div>
+              <div class="gift-info">
+                <h4 class="gift-title">Spiked Leather Choker Set</h4>
+                <p class="gift-desc">Bespoke calfskin collar & matching wrist cuffs</p>
+                <div class="gift-price">$280 USD</div>
+              </div>
+              <button type="button" class="btn-select-gift">Select</button>
+            </div>
+
+            <div class="gift-card" data-gift-title="100 Black Velvet Preserved Roses" data-gift-price="180">
+              <div class="gift-icon">🌹</div>
+              <div class="gift-info">
+                <h4 class="gift-title">100 Black Velvet Roses</h4>
+                <p class="gift-desc">Everlasting gothic roses in luxury box</p>
+                <div class="gift-price">$180 USD</div>
+              </div>
+              <button type="button" class="btn-select-gift">Select</button>
+            </div>
+
+            <div class="gift-card" data-gift-title="Tom Ford Signature Fragrance" data-gift-price="320">
+              <div class="gift-icon">💄</div>
+              <div class="gift-info">
+                <h4 class="gift-title">Tom Ford Black Orchid / Cherry</h4>
+                <p class="gift-desc">Private blend perfume of power & intrigue</p>
+                <div class="gift-price">$320 USD</div>
+              </div>
+              <button type="button" class="btn-select-gift">Select</button>
+            </div>
+
+            <div class="gift-card" data-gift-title="Daily Morning Espresso Fuel" data-gift-price="20">
+              <div class="gift-icon">☕</div>
+              <div class="gift-info">
+                <h4 class="gift-title">Morning Espresso Fuel</h4>
+                <p class="gift-desc">Daily coffee & gourmet energy tribute</p>
+                <div class="gift-price">$20 USD</div>
+              </div>
+              <button type="button" class="btn-select-gift">Select</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tribute Payment Breakdown -->
+        <div class="tribute-checkout-box">
+          <div class="tribute-total-line">
+            <span>Total Tribute Value:</span>
+            <strong id="tributeTotalDisplay" class="tribute-total-val">$50 USD</strong>
+          </div>
+
+          <div class="tribute-methods">
+            <span class="methods-label">Direct Tribute Transfer Methods:</span>
+            <div class="payment-method-pills">
+              <button type="button" class="pill-method active" data-method="crypto">Crypto (USDT / BTC / ETH)</button>
+              <button type="button" class="pill-method" data-method="cashapp">CashApp</button>
+              <button type="button" class="pill-method" data-method="paypal">PayPal / Card</button>
+            </div>
+
+            <div id="methodDetailsCrypto" class="method-details-pane active">
+              <div class="wallet-copy-box">
+                <span class="wallet-label">USDT (TRC20 Network Address):</span>
+                <code id="walletAddr">TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t</code>
+                <button type="button" class="btn-copy-addr" data-copy="TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t">Copy</button>
+              </div>
+            </div>
+
+            <div id="methodDetailsCashapp" class="method-details-pane">
+              <div class="wallet-copy-box">
+                <span class="wallet-label">CashApp Cashtag:</span>
+                <code id="cashappTag">$ObedienceControlVIP</code>
+                <button type="button" class="btn-copy-addr" data-copy="$ObedienceControlVIP">Copy</button>
+              </div>
+            </div>
+
+            <div id="methodDetailsPaypal" class="method-details-pane">
+              <div class="wallet-copy-box">
+                <span class="wallet-label">PayPal Direct Tribute:</span>
+                <code id="paypalEmail">tribute@obedienceandcontrol.vip</code>
+                <button type="button" class="btn-copy-addr" data-copy="tribute@obedienceandcontrol.vip">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <button id="btnConfirmTribute" class="modal-btn-submit" style="margin-top: 1.2rem; background: linear-gradient(135deg, #ffd32a 0%, #ea5fb5 50%, #b82633 100%); color: #000; font-weight: 800;">
+            ✨ CONFIRM TRIBUTE & NOTIFY TRAINER
+          </button>
+        </div>
+      </div>
+
+      <!-- Tribute Success State -->
+      <div id="tributeSuccessState" class="modal-success-state" style="display: none;">
+        <div class="success-icon" style="background: rgba(255, 211, 42, 0.2); color: var(--accent-gold); border-color: var(--accent-gold);">👑</div>
+        <h3 class="modal-title" style="color: #fff; margin-bottom: 0.5rem;">TRIBUTE ACKNOWLEDGED</h3>
+        <p style="color: var(--accent-gold); font-size: 1rem; margin-bottom: 1.2rem; font-weight: 700;">
+          Your devotion has been recorded in the VIP register.
+        </p>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; margin-bottom: 1.5rem;">
+          Reference: <strong id="tributeRefToken" style="color: #fff;">TRB-948102</strong><br>
+          Send your transfer confirmation receipt via Telegram or WhatsApp to immediately activate your prioritized status.
+        </p>
+        <button id="btnCloseTributeSuccess" class="modal-btn-submit" style="width: auto; padding: 0.7rem 2rem;">
+          RETURN WITH HONOR
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
