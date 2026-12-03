@@ -176,7 +176,7 @@
           <!-- CTA Banner to Packages -->
           <div class="cta-banner">
             <h3>Ready to put on the collar and take control?</h3>
-            <p>Discover the 5 official protocols available on the packages page and start today.</p>
+            <p>Discover the 7 official protocols available on the packages page and start today.</p>
             <a href="paquetes.html" class="see-button" style="display:inline-flex; width: 220px; font-size:1rem; letter-spacing: 2px;">
               GO TO PACKAGES
             </a>
@@ -337,12 +337,32 @@
           <div class="tribute-methods">
             <span class="methods-label">Direct Tribute Transfer Methods:</span>
             <div class="payment-method-pills">
-              <button type="button" class="pill-method active" data-method="crypto">Crypto (USDT / BTC / ETH)</button>
+              <button type="button" class="pill-method active" data-method="card">Visa / Mastercard</button>
+              <button type="button" class="pill-method" data-method="crypto">Crypto (USDT / BTC / ETH)</button>
               <button type="button" class="pill-method" data-method="cashapp">CashApp</button>
-              <button type="button" class="pill-method" data-method="paypal">PayPal / Card</button>
+              <button type="button" class="pill-method" data-method="paypal">PayPal</button>
             </div>
 
-            <div id="methodDetailsCrypto" class="method-details-pane active">
+            <div id="methodDetailsCard" class="method-details-pane active">
+              <div class="wallet-copy-box card-tribute-box">
+                <div class="card-tribute-brands">
+                  <svg class="pill-card-svg" viewBox="0 0 48 18" aria-hidden="true">
+                    <rect width="48" height="18" rx="3" fill="#14276B"/>
+                    <text x="24" y="13" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="900" font-style="italic" font-size="10" letter-spacing="1">VISA</text>
+                  </svg>
+                  <svg class="pill-card-svg" viewBox="0 0 48 18" aria-hidden="true">
+                    <rect width="48" height="18" rx="3" fill="#1A1416"/>
+                    <circle cx="19" cy="9" r="5.8" fill="#EB001B"/>
+                    <circle cx="29" cy="9" r="5.8" fill="#F79E1B" fill-opacity="0.9"/>
+                  </svg>
+                  <span class="wallet-label">Instant Encrypted Card Invoice:</span>
+                </div>
+                <code id="cardInvoiceEmail">billing@obedienceandcontrol.vip</code>
+                <button type="button" class="btn-copy-addr" data-copy="billing@obedienceandcontrol.vip">Copy</button>
+              </div>
+            </div>
+
+            <div id="methodDetailsCrypto" class="method-details-pane">
               <div class="wallet-copy-box">
                 <span class="wallet-label">USDT (TRC20 Network Address):</span>
                 <code id="walletAddr">TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t</code>

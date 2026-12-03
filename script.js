@@ -244,32 +244,56 @@ function initSeeButton() {
 }
 
 // ==========================================================================
-// 4. PACKAGE CARDS & MODAL INTENT
+// 4. PACKAGE CARDS — DIRECT PAYMENT LINKS
 // ==========================================================================
+// ⚙️  PAYMENT LINKS — Replace each placeholder URL with your real Mercado Pago / PayPal payment link.
+//     Each key matches the data-package-title attribute on the card.
+//     Mercado Pago links: https://mpago.la/XXXXXXX  (or the full URL from your MP dashboard)
+//     PayPal links:       https://www.paypal.com/paypalme/YOURUSERNAME/AMOUNT  (or a direct checkout link)
+const PAYMENT_LINKS = {
+  "GOD'S EYE MODE (15 Days)":  "https://PLACEHOLDER-MERCADOPAGO-GODS-EYE-15DAYS.com",   // ← replace with your MP link
+  "GOD'S EYE MODE (1 Month)":  "https://PLACEHOLDER-MERCADOPAGO-GODS-EYE-1MONTH.com",   // ← replace with your MP link
+  "ASSESSMENT":                 "https://PLACEHOLDER-MERCADOPAGO-ASSESSMENT.com",          // ← replace with your MP link
+  "LEVEL UP YOUR GAINS":        "https://PLACEHOLDER-MERCADOPAGO-LEVEL-UP-GAINS.com",     // ← replace with your MP link
+  "CONFIDENT":                  "https://PLACEHOLDER-MERCADOPAGO-CONFIDENT.com",           // ← replace with your MP link
+  "LET'S TALK (30 Min)":        "https://PLACEHOLDER-MERCADOPAGO-LETS-TALK-30MIN.com",     // ← replace with your MP link
+  "LET'S TALK (1 Hour)":        "https://PLACEHOLDER-MERCADOPAGO-LETS-TALK-1HR.com",       // ← replace with your MP link
+};
+
+// Optional PayPal links (if you want a separate PayPal option per package)
+const PAYPAL_LINKS = {
+  "GOD'S EYE MODE (15 Days)":  "https://PLACEHOLDER-PAYPAL-GODS-EYE-15DAYS.com",   // ← replace with your PayPal link
+  "GOD'S EYE MODE (1 Month)":  "https://PLACEHOLDER-PAYPAL-GODS-EYE-1MONTH.com",   // ← replace with your PayPal link
+  "ASSESSMENT":                 "https://PLACEHOLDER-PAYPAL-ASSESSMENT.com",          // ← replace with your PayPal link
+  "LEVEL UP YOUR GAINS":        "https://PLACEHOLDER-PAYPAL-LEVEL-UP-GAINS.com",     // ← replace with your PayPal link
+  "CONFIDENT":                  "https://PLACEHOLDER-PAYPAL-CONFIDENT.com",           // ← replace with your PayPal link
+  "LET'S TALK (30 Min)":        "https://PLACEHOLDER-PAYPAL-LETS-TALK-30MIN.com",     // ← replace with your PayPal link
+  "LET'S TALK (1 Hour)":        "https://PLACEHOLDER-PAYPAL-LETS-TALK-1HR.com",       // ← replace with your PayPal link
+};
+
 function initPackageCards() {
-  const buttons = document.querySelectorAll('.btn-select-pkg');
-  buttons.forEach(btn => {
-    btn.addEventListener('mouseenter', () => sfx.playHover());
-    btn.addEventListener('click', (e) => {
-      if (btn.classList.contains('btn-tribute-vip-cta')) {
-        // Handled by tribute modal trigger
-        return;
-      }
-      e.preventDefault();
+  // Direct payment link buttons (a.btn-pay-link) — navigate to external checkout
+  const payLinks = document.querySelectorAll('a.btn-pay-link');
+  payLinks.forEach(link => {
+    link.addEventListener('mouseenter', () => sfx.playHover());
+    link.addEventListener('click', (e) => {
       sfx.playSnap();
-
-      const card = btn.closest('.pkg-card');
-      if (!card) return;
-
-      const title = card.getAttribute('data-package-title') || card.querySelector('.card-title')?.innerText || 'Protocol';
-      const price = card.getAttribute('data-package-price') || card.querySelector('.card-price-tag')?.innerText || '$0 USD';
-      const subtitle = card.getAttribute('data-package-sub') || card.querySelector('.card-subtitle')?.innerText || '';
-
-      openBookingModal(title, price, subtitle);
+      // Link follows naturally via href — no preventDefault needed
     });
   });
 
-  // Tip trigger buttons in card
+  // VIP Tribute card CTA still opens tribute modal
+  const tributeVipBtn = document.querySelector('.btn-tribute-vip-cta');
+  if (tributeVipBtn) {
+    tributeVipBtn.addEventListener('mouseenter', () => sfx.playHover());
+    tributeVipBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      sfx.playGold();
+      openTributeModal();
+    });
+  }
+
+  // Tip trigger buttons in each card
   const tipTriggers = document.querySelectorAll('.btn-card-tip-trigger');
   tipTriggers.forEach(btn => {
     btn.addEventListener('click', (e) => {
@@ -315,16 +339,6 @@ function initFilters() {
   });
 }
 
-// Mercado Pago Payment Links Configuration (Visa / Mastercard checkout)
-// Paste your Mercado Pago payment link(s) below once ready.
-const MERCADO_PAGO_LINKS = {
-  default: '', // General Mercado Pago link (used if no package-specific link is set)
-  "GOD'S EYE MODE (15 Days)": '',
-  "GOD'S EYE MODE (1 Month)": '',
-  'ASSESSMENT': '',
-  'LEVEL UP YOUR GAINS': '',
-  'CONFIDENT': ''
-};
 
 // ==========================================================================
 // 5. MODAL SYSTEM (BOOKING / BLUEPRINT / TRIBUTES)
@@ -422,7 +436,7 @@ function initModals() {
         const mpActionBox = document.getElementById('mercadoPagoActionBox');
         const mpPayLink = document.getElementById('mercadoPagoPayLink');
         const pkgTitle = (document.getElementById('modalPkgTitle')?.textContent || '').trim();
-        const mpUrl = MERCADO_PAGO_LINKS[pkgTitle] || MERCADO_PAGO_LINKS.default;
+        const mpUrl = PAYMENT_LINKS[pkgTitle] || '';
 
         if (mpActionBox && mpPayLink) {
           if ((selectedBookingMethod === 'visa' || selectedBookingMethod === 'mastercard') && mpUrl) {

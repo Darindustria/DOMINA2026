@@ -789,6 +789,14 @@ body::before {
   grid-column: span 6;
 }
 
+.card-talk-30 {
+  grid-column: span 6;
+}
+
+.card-talk-60 {
+  grid-column: span 6;
+}
+
 /* Package Card Base */
 .pkg-card {
   position: relative;
@@ -980,6 +988,81 @@ body::before {
 
 .btn-select-pkg:active {
   transform: translateY(0);
+}
+
+/* ==========================================================================
+   CARD — PAYMENT LOGOS ROW (inside each package card, below buy button)
+   ========================================================================== */
+.card-payment-logos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.pay-logos-label {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.pay-logos-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  flex-wrap: nowrap;
+}
+
+.pay-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  overflow: hidden;
+  opacity: 0.75;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  cursor: default;
+}
+
+a.pay-logo-badge {
+  cursor: pointer;
+}
+
+.pay-logo-badge:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+.pay-logo-badge svg {
+  display: block;
+  width: 48px;
+  height: 18px;
+}
+
+.pay-logo-badge.pay-mp-wide svg {
+  width: 58px;
+  height: 20px;
+}
+
+/* Link-styled btn-select-pkg (a tag replacing button) */
+a.btn-select-pkg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: #fff;
+}
+
+a.btn-select-pkg:visited {
+  color: #fff;
 }
 
 /* ==========================================================================
@@ -1412,7 +1495,9 @@ body::before {
   .card-gods-eye-30,
   .card-assessment,
   .card-gains,
-  .card-confident {
+  .card-confident,
+  .card-talk-30,
+  .card-talk-60 {
     grid-column: span 12;
   }
 
