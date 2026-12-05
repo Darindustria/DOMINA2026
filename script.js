@@ -251,7 +251,7 @@ function initSeeButton() {
 //     Mercado Pago links: https://mpago.la/XXXXXXX  (or the full URL from your MP dashboard)
 //     PayPal links:       https://www.paypal.com/paypalme/YOURUSERNAME/AMOUNT  (or a direct checkout link)
 const PAYMENT_LINKS = {
-  "GOD'S EYE MODE (15 Days)":  "https://PLACEHOLDER-MERCADOPAGO-GODS-EYE-15DAYS.com",   // ← replace with your MP link
+  "GOD'S EYE MODE (15 Days)":  "https://mpago.li/1h8VMDr",
   "GOD'S EYE MODE (1 Month)":  "https://PLACEHOLDER-MERCADOPAGO-GODS-EYE-1MONTH.com",   // ← replace with your MP link
   "ASSESSMENT":                 "https://PLACEHOLDER-MERCADOPAGO-ASSESSMENT.com",          // ← replace with your MP link
   "LEVEL UP YOUR GAINS":        "https://PLACEHOLDER-MERCADOPAGO-LEVEL-UP-GAINS.com",     // ← replace with your MP link
