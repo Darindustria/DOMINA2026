@@ -252,10 +252,10 @@ function initSeeButton() {
 //     PayPal links:       https://www.paypal.com/paypalme/YOURUSERNAME/AMOUNT  (or a direct checkout link)
 const PAYMENT_LINKS = {
   "GOD'S EYE MODE (15 Days)":  "https://mpago.li/1h8VMDr",
-  "GOD'S EYE MODE (1 Month)":  "https://PLACEHOLDER-MERCADOPAGO-GODS-EYE-1MONTH.com",   // ← replace with your MP link
-  "ASSESSMENT":                 "https://PLACEHOLDER-MERCADOPAGO-ASSESSMENT.com",          // ← replace with your MP link
-  "LEVEL UP YOUR GAINS":        "https://PLACEHOLDER-MERCADOPAGO-LEVEL-UP-GAINS.com",     // ← replace with your MP link
-  "CONFIDENT":                  "https://PLACEHOLDER-MERCADOPAGO-CONFIDENT.com",           // ← replace with your MP link
+  "GOD'S EYE MODE (1 Month)":  "https://mpago.li/1BhHZi",
+  "ASSESSMENT":                 "https://mpago.li/1vPvpr8",
+  "LEVEL UP YOUR GAINS":        "https://mpago.li/27c3uSS",
+  "CONFIDENT":                  "https://mpago.li/2D3Q5HP",
   "LET'S TALK (30 Min)":        "https://PLACEHOLDER-MERCADOPAGO-LETS-TALK-30MIN.com",     // ← replace with your MP link
   "LET'S TALK (1 Hour)":        "https://PLACEHOLDER-MERCADOPAGO-LETS-TALK-1HR.com",       // ← replace with your MP link
 };
