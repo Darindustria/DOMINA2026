@@ -21,6 +21,19 @@
 
   <div class="site-wrapper">
 
+    <!-- Official Packages Announcement Bar -->
+    <div id="promoAnnounceBar" class="promo-announce-bar" role="region" aria-label="Official packages flyer">
+      <div class="promo-announce-inner">
+        <span class="promo-announce-badge">✦ OFFICIAL AD</span>
+        <span class="promo-announce-text">Share or download the <strong>2026 Discipline Protocols</strong> promotional flyer</span>
+        <div class="promo-announce-actions">
+          <button type="button" class="btn-announce-view btn-open-ad">View Ad</button>
+          <a href="assets/packages-ad.png" download="obedience-and-control-packages-ad.png" class="btn-announce-cta">Download PNG</a>
+        </div>
+      </div>
+      <button type="button" id="closeAnnounceBar" class="promo-announce-close" aria-label="Dismiss announcement">&times;</button>
+    </div>
+
     <!-- Top Navigation -->
     <header class="site-nav">
       <div class="nav-container">
@@ -1224,6 +1237,25 @@
       </div>
       <div class="blueprint-img-wrapper">
         <img src="assets/original_design.png" alt="Obedience and Control design sketch">
+      </div>
+    </div>
+  </div>
+
+  <!-- Official Packages Promotional Ad Modal -->
+  <div id="packagesAdModal" class="modal-overlay" data-auto-open="false" aria-hidden="true">
+    <div class="modal-box ad-modal-box">
+      <button class="modal-close-btn" aria-label="Close announcement">&times;</button>
+      <div class="ad-modal-header">
+        <span class="ad-modal-tag">✦ OFFICIAL ANNOUNCEMENT ✦</span>
+        <h3 class="ad-modal-title">Discipline Protocols &amp; Rates</h3>
+        <p class="ad-modal-sub">All 7 official packages + VIP Devotion Tribute — ready to share.</p>
+      </div>
+      <div class="ad-modal-img-wrap">
+        <img src="assets/packages-ad.png" alt="Obedience and Control Official 2026 Packages Poster" class="ad-modal-img">
+      </div>
+      <div class="ad-modal-actions">
+        <button type="button" class="ad-btn-primary" onclick="closeAllModals()">Back to Packages</button>
+        <a href="assets/packages-ad.png" download="obedience-and-control-packages-ad.png" class="ad-btn-secondary">Download Ad (PNG)</a>
       </div>
     </div>
   </div>

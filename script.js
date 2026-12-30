@@ -180,6 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFilters();
   initModals();
   initTributeModal();
+  initPromoAnnouncement();
   initFAQ();
   initAtmosphericCanvas();
 });
@@ -252,7 +253,7 @@ function initSeeButton() {
 //     PayPal links:       https://www.paypal.com/paypalme/YOURUSERNAME/AMOUNT  (or a direct checkout link)
 const PAYMENT_LINKS = {
   "GOD'S EYE MODE (15 Days)":  "https://mpago.li/1h8VMDr",
-  "GOD'S EYE MODE (1 Month)":  "https://mpago.li/1BhHZi",
+  "GOD'S EYE MODE (1 Month)":  "https://mpago.li/1BhHZi8",
   "ASSESSMENT":                 "https://mpago.li/1vPvpr8",
   "LEVEL UP YOUR GAINS":        "https://mpago.li/27c3uSS",
   "CONFIDENT":                  "https://mpago.li/2D3Q5HP",
@@ -682,8 +683,57 @@ function openTributeModal() {
 function closeAllModals() {
   document.querySelectorAll('.modal-overlay').forEach(modal => {
     modal.classList.remove('active');
+    modal.setAttribute('aria-hidden', 'true');
   });
   document.body.style.overflow = '';
+}
+
+// ==========================================================================
+// 6.5. OFFICIAL PACKAGES ANNOUNCEMENT BAR & PROMO AD MODAL
+// ==========================================================================
+function initPromoAnnouncement() {
+  const bar = document.getElementById('promoAnnounceBar');
+  const closeBarBtn = document.getElementById('closeAnnounceBar');
+  const adModal = document.getElementById('packagesAdModal');
+
+  if (bar && sessionStorage.getItem('promo_bar_dismissed') === 'true') {
+    bar.classList.add('dismissed');
+  }
+
+  if (closeBarBtn && bar) {
+    closeBarBtn.addEventListener('click', () => {
+      sfx.playClick();
+      bar.classList.add('dismissed');
+      sessionStorage.setItem('promo_bar_dismissed', 'true');
+    });
+  }
+
+  const openAdModal = () => {
+    if (!adModal) return;
+    adModal.classList.add('active');
+    adModal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  };
+
+  document.querySelectorAll('.btn-open-ad').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      sfx.playGold();
+      openAdModal();
+    });
+  });
+
+  if (adModal && adModal.getAttribute('data-auto-open') === 'true') {
+    if (sessionStorage.getItem('packages_ad_seen') !== 'true') {
+      setTimeout(() => {
+        const anyOpen = document.querySelector('.modal-overlay.active');
+        if (!anyOpen) {
+          openAdModal();
+          sessionStorage.setItem('packages_ad_seen', 'true');
+        }
+      }, 900);
+    }
+  }
 }
 
 // ==========================================================================

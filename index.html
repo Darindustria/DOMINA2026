@@ -21,6 +21,19 @@
 
   <div class="site-wrapper">
 
+    <!-- Official Packages Announcement Bar -->
+    <div id="promoAnnounceBar" class="promo-announce-bar" role="region" aria-label="Official packages announcement">
+      <div class="promo-announce-inner">
+        <span class="promo-announce-badge">✦ NEW 2026</span>
+        <span class="promo-announce-text">Official Discipline Protocols Open — <strong>7 Packages from $70 USD</strong> + VIP Devotion Tribute</span>
+        <div class="promo-announce-actions">
+          <button type="button" class="btn-announce-view btn-open-ad">View Ad</button>
+          <a href="paquetes.html" class="btn-announce-cta">View Packages →</a>
+        </div>
+      </div>
+      <button type="button" id="closeAnnounceBar" class="promo-announce-close" aria-label="Dismiss announcement">&times;</button>
+    </div>
+
     <!-- Top Navigation -->
     <header class="site-nav">
       <div class="nav-container">
@@ -409,6 +422,25 @@
         </button>
       </div>
 
+    </div>
+  </div>
+
+  <!-- Modal 2: Official Packages Promotional Ad -->
+  <div id="packagesAdModal" class="modal-overlay" data-auto-open="true" aria-hidden="true">
+    <div class="modal-box ad-modal-box">
+      <button class="modal-close-btn" aria-label="Close announcement">&times;</button>
+      <div class="ad-modal-header">
+        <span class="ad-modal-tag">✦ OFFICIAL ANNOUNCEMENT ✦</span>
+        <h3 class="ad-modal-title">Discipline Protocols &amp; Rates</h3>
+        <p class="ad-modal-sub">All 7 official packages + VIP Devotion Tribute are now open. Strictly limited monthly slots.</p>
+      </div>
+      <div class="ad-modal-img-wrap">
+        <img src="assets/packages-ad.png" alt="Obedience and Control Official 2026 Packages Poster" class="ad-modal-img">
+      </div>
+      <div class="ad-modal-actions">
+        <a href="paquetes.html" class="ad-btn-primary">Explore All Packages →</a>
+        <a href="assets/packages-ad.png" download="obedience-and-control-packages-ad.png" class="ad-btn-secondary">Download Ad (PNG)</a>
+      </div>
     </div>
   </div>
 
