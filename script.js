@@ -257,7 +257,7 @@ const PAYMENT_LINKS = {
   "ASSESSMENT":                 "https://mpago.li/1vPvpr8",
   "LEVEL UP YOUR GAINS":        "https://mpago.li/27c3uSS",
   "CONFIDENT":                  "https://mpago.li/2D3Q5HP",
-  "LET'S TALK (30 Min)":        "https://PLACEHOLDER-MERCADOPAGO-LETS-TALK-30MIN.com",     // ← replace with your MP link
+  "LET'S TALK (30 Min)":        "https://mpago.li/33N6rsV",
   "LET'S TALK (1 Hour)":        "https://PLACEHOLDER-MERCADOPAGO-LETS-TALK-1HR.com",       // ← replace with your MP link
 };
 
