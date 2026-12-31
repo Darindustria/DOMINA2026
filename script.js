@@ -258,7 +258,7 @@ const PAYMENT_LINKS = {
   "LEVEL UP YOUR GAINS":        "https://mpago.li/27c3uSS",
   "CONFIDENT":                  "https://mpago.li/2D3Q5HP",
   "LET'S TALK (30 Min)":        "https://mpago.li/33N6rsV",
-  "LET'S TALK (1 Hour)":        "https://PLACEHOLDER-MERCADOPAGO-LETS-TALK-1HR.com",       // ← replace with your MP link
+  "LET'S TALK (1 Hour)":        "https://mpago.li/1tgThB6",
 };
 
 // Optional PayPal links (if you want a separate PayPal option per package)
